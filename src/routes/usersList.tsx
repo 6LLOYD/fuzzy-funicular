@@ -12,19 +12,19 @@ export const Route = createFileRoute("/usersList")({
         to: "/login",
       });
     }
-    try {
-      const response = await api.get<{ isAdmin: boolean }>("/isadmin");
+    // try {
+    //   const response = await api.get<{ isAdmin: boolean }>("/isadmin");
 
-      if (response.data.isAdmin === false) {
-        throw redirect({
-          to: "/",
-        });
-      }
-    } catch (error) {
-      throw redirect({
-        to: "/",
-      });
-    }
+    //   if (response.data.isAdmin === false) {
+    //     throw redirect({
+    //       to: "/",
+    //     });
+    //   }
+    // } catch (error) {
+    //   throw redirect({
+    //     to: "/",
+    //   });
+    // }
   },
   component: UsersList,
 });

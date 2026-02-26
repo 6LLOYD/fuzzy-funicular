@@ -14,20 +14,20 @@ export const Route = createFileRoute("/addConference")({
       });
     }
 
-    try {
-      const response = await api.get<{ isAdmin: boolean }>("/isadmin");
+    // try {
+    //   const response = await api.get<{ isAdmin: boolean }>("/isadmin");
 
-      if (response.data.isAdmin === false) {
-        throw redirect({
-          to: "/", 
-        });
-      }
-    } catch (error) {
+    //   if (response.data.isAdmin === false) {
+    //     throw redirect({
+    //       to: "/", 
+    //     });
+    //   }
+    // } catch (error) {
 
-      throw redirect({
-        to: "/",
-      });
-    }
+    //   throw redirect({
+    //     to: "/",
+    //   });
+    // }
   },
   component: AddConference,
 });

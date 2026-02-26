@@ -36,7 +36,7 @@ export const Header = () => {
     <header className="retro-container p-4 mb-6 flex justify-between items-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
       <h1 id="header-title">FUZZY FUNICULAR</h1>
       <p id="header-subtitle">
-        Bienvenue sur le site {userId} ({userType})
+        Bienvenue  {userId} ({userType})
       </p>
       <button
         onClick={handleLogout}
